@@ -1,0 +1,47 @@
+﻿08:20:05 === phần gpu
+08:20:11 Bi-LSTM theo thời gian (test 2012) | học Word2Vec trên 222326
+08:23:34     epoch 1: loss 0.6709, val macro-F1 0.6998
+08:25:04     epoch 2: loss 0.5618, val macro-F1 0.6924
+08:26:26     epoch 3: loss 0.5154, val macro-F1 0.7157
+08:27:50     epoch 4: loss 0.4824, val macro-F1 0.7184
+08:29:13     epoch 5: loss 0.4524, val macro-F1 0.7141
+08:30:35     epoch 6: loss 0.4241, val macro-F1 0.7292
+08:32:02     epoch 7: loss 0.4017, val macro-F1 0.7267
+08:33:30     epoch 8: loss 0.3744, val macro-F1 0.7283
+08:33:40   theo thời gian (test 2012) | Bi-LSTM: macro-F1 0.7340
+08:33:44 Bi-LSTM theo người dùng | học Word2Vec trên 275070
+08:37:47     epoch 1: loss 0.6499, val macro-F1 0.7009
+08:39:41     epoch 2: loss 0.5470, val macro-F1 0.7127
+08:41:36     epoch 3: loss 0.5023, val macro-F1 0.7412
+08:43:27     epoch 4: loss 0.4700, val macro-F1 0.7388
+08:45:18     epoch 5: loss 0.4422, val macro-F1 0.7389
+08:45:22   theo người dùng | Bi-LSTM: macro-F1 0.7385
+08:45:26 Bi-LSTM ngẫu nhiên, seed 1 | học Word2Vec trên 275077
+08:49:24     epoch 1: loss 0.6520, val macro-F1 0.6882
+08:51:09     epoch 2: loss 0.5457, val macro-F1 0.7102
+08:52:54     epoch 3: loss 0.5026, val macro-F1 0.7329
+08:54:39     epoch 4: loss 0.4703, val macro-F1 0.7144
+08:56:28     epoch 5: loss 0.4446, val macro-F1 0.7464
+08:58:32     epoch 6: loss 0.4197, val macro-F1 0.7376
+09:00:37     epoch 7: loss 0.3952, val macro-F1 0.7357
+09:00:41   ngẫu nhiên, seed 1 | Bi-LSTM: macro-F1 0.7463
+09:00:45 Bi-LSTM ngẫu nhiên, seed 2 | học Word2Vec trên 275077
+09:05:30     epoch 1: loss 0.6525, val macro-F1 0.6915
+09:07:37     epoch 2: loss 0.5485, val macro-F1 0.6975
+09:09:33     epoch 3: loss 0.5045, val macro-F1 0.7013
+09:11:17     epoch 4: loss 0.4721, val macro-F1 0.7409
+09:13:19     epoch 5: loss 0.4430, val macro-F1 0.7208
+09:15:21     epoch 6: loss 0.4179, val macro-F1 0.7314
+09:15:26   ngẫu nhiên, seed 2 | Bi-LSTM: macro-F1 0.7392
+09:15:29 Bi-LSTM ngẫu nhiên, seed 3 | học Word2Vec trên 275077
+09:20:08     epoch 1: loss 0.6501, val macro-F1 0.7047
+09:22:08     epoch 2: loss 0.5458, val macro-F1 0.7241
+09:24:08     epoch 3: loss 0.5031, val macro-F1 0.7147
+09:26:09     epoch 4: loss 0.4719, val macro-F1 0.7259
+09:28:14     epoch 5: loss 0.4446, val macro-F1 0.7331
+09:30:12     epoch 6: loss 0.4168, val macro-F1 0.7340
+09:31:59     epoch 7: loss 0.3939, val macro-F1 0.7368
+09:33:46     epoch 8: loss 0.3689, val macro-F1 0.7244
+09:35:33     epoch 9: loss 0.3468, val macro-F1 0.7286
+09:35:37   ngẫu nhiên, seed 3 | Bi-LSTM: macro-F1 0.7394
+09:35:37 xong

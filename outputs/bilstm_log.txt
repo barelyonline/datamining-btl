@@ -1,0 +1,63 @@
+﻿03:31:41 thiết bị: cuda NVIDIA GeForce RTX 4060 Laptop GPU
+03:31:56 cấu hình {'an': 64, 'dropout': 0.3, 'do_dai': 100}
+03:33:18     epoch 1: loss 0.6410, val macro-F1 0.6753
+03:34:31     epoch 2: loss 0.5321, val macro-F1 0.6892
+03:35:45     epoch 3: loss 0.4866, val macro-F1 0.7090
+03:36:49     epoch 4: loss 0.4487, val macro-F1 0.7286
+03:37:59     epoch 5: loss 0.4115, val macro-F1 0.7235
+03:39:15     epoch 6: loss 0.3760, val macro-F1 0.7250
+03:39:29 cấu hình {'an': 64, 'dropout': 0.3, 'do_dai': 200}
+03:41:36     epoch 1: loss 0.6287, val macro-F1 0.7117
+03:43:42     epoch 2: loss 0.5196, val macro-F1 0.6847
+03:45:49     epoch 3: loss 0.4735, val macro-F1 0.7184
+03:47:56     epoch 4: loss 0.4328, val macro-F1 0.7351
+03:50:03     epoch 5: loss 0.3975, val macro-F1 0.7295
+03:52:07     epoch 6: loss 0.3611, val macro-F1 0.7285
+03:52:09 cấu hình {'an': 64, 'dropout': 0.5, 'do_dai': 100}
+03:53:26     epoch 1: loss 0.6694, val macro-F1 0.6895
+03:54:37     epoch 2: loss 0.5613, val macro-F1 0.6716
+03:55:52     epoch 3: loss 0.5212, val macro-F1 0.7135
+03:57:08     epoch 4: loss 0.4914, val macro-F1 0.7282
+03:58:20     epoch 5: loss 0.4669, val macro-F1 0.7179
+03:59:36     epoch 6: loss 0.4430, val macro-F1 0.7172
+03:59:38 cấu hình {'an': 64, 'dropout': 0.5, 'do_dai': 200}
+04:01:45     epoch 1: loss 0.6646, val macro-F1 0.7009
+04:03:53     epoch 2: loss 0.5501, val macro-F1 0.6924
+04:05:58     epoch 3: loss 0.5108, val macro-F1 0.7186
+04:08:10     epoch 4: loss 0.4796, val macro-F1 0.7327
+04:10:24     epoch 5: loss 0.4526, val macro-F1 0.7211
+04:12:32     epoch 6: loss 0.4285, val macro-F1 0.7303
+04:12:34 cấu hình {'an': 128, 'dropout': 0.3, 'do_dai': 100}
+04:13:49     epoch 1: loss 0.6337, val macro-F1 0.6782
+04:15:03     epoch 2: loss 0.5316, val macro-F1 0.7001
+04:16:16     epoch 3: loss 0.4834, val macro-F1 0.7027
+04:17:30     epoch 4: loss 0.4426, val macro-F1 0.7291
+04:18:43     epoch 5: loss 0.4069, val macro-F1 0.7200
+04:19:59     epoch 6: loss 0.3695, val macro-F1 0.7223
+04:20:00 cấu hình {'an': 128, 'dropout': 0.3, 'do_dai': 200}
+04:22:07     epoch 1: loss 0.6271, val macro-F1 0.6936
+04:24:13     epoch 2: loss 0.5178, val macro-F1 0.6836
+04:26:17     epoch 3: loss 0.4702, val macro-F1 0.7197
+04:28:21     epoch 4: loss 0.4279, val macro-F1 0.7328
+04:30:24     epoch 5: loss 0.3923, val macro-F1 0.7399
+04:32:29     epoch 6: loss 0.3547, val macro-F1 0.7333
+04:34:33     epoch 7: loss 0.3210, val macro-F1 0.7302
+04:34:35 cấu hình {'an': 128, 'dropout': 0.5, 'do_dai': 100}
+04:35:49     epoch 1: loss 0.6612, val macro-F1 0.6939
+04:37:02     epoch 2: loss 0.5566, val macro-F1 0.6877
+04:38:15     epoch 3: loss 0.5154, val macro-F1 0.7035
+04:39:30     epoch 4: loss 0.4833, val macro-F1 0.7309
+04:40:44     epoch 5: loss 0.4596, val macro-F1 0.7197
+04:41:59     epoch 6: loss 0.4338, val macro-F1 0.7223
+04:42:00 cấu hình {'an': 128, 'dropout': 0.5, 'do_dai': 200}
+04:44:04     epoch 1: loss 0.6530, val macro-F1 0.6889
+04:46:09     epoch 2: loss 0.5452, val macro-F1 0.6999
+04:48:14     epoch 3: loss 0.5018, val macro-F1 0.7134
+04:50:18     epoch 4: loss 0.4676, val macro-F1 0.7374
+04:52:22     epoch 5: loss 0.4401, val macro-F1 0.7321
+04:54:27     epoch 6: loss 0.4141, val macro-F1 0.7375
+04:56:28     epoch 7: loss 0.3899, val macro-F1 0.7352
+04:59:31     epoch 8: loss 0.3656, val macro-F1 0.7424
+05:02:19     epoch 9: loss 0.3460, val macro-F1 0.7355
+05:05:26     epoch 10: loss 0.3265, val macro-F1 0.7321
+05:05:29 tốt nhất: {'an': 128.0, 'dropout': 0.5, 'do_dai': 200.0, 'macro_f1_val': 0.7424004807647693, 'f1_tieu_cuc_val': 0.8016313779937522, 'f1_trung_lap_val': 0.4794985635936276, 'f1_tich_cuc_val': 0.9460715007069279, 'so_epoch': 10.0, 'epoch_tot': 8.0, 'giay': 1406.2045167000033}

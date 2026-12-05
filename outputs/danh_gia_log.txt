@@ -1,0 +1,57 @@
+﻿08:20:04 === phần test
+08:20:05 test ngẫu nhiên: 78594 dòng; train: 275077
+08:20:06   Luôn đoán lớp đông nhất: macro-F1 0.2920
+08:20:40   MNB (TF-IDF): macro-F1 0.6905
+08:21:14   Linear SVM (TF-IDF): macro-F1 0.7446
+08:21:46   Hồi quy logistic (TF-IDF): macro-F1 0.7263
+08:22:13   Random Forest (TF-IDF): macro-F1 0.6501
+08:24:45   Linear SVM (Word2Vec): macro-F1 0.6437
+08:24:52   Hồi quy logistic (Word2Vec): macro-F1 0.6205
+08:25:01   Random Forest (Word2Vec): macro-F1 0.5348
+08:27:40   Linear SVM (FastText): macro-F1 0.6453
+08:27:45   Hồi quy logistic (FastText): macro-F1 0.6216
+08:27:53   Random Forest (FastText): macro-F1 0.5355
+08:28:09   Bi-LSTM: macro-F1 0.7414
+08:32:25   Linear SVM (TF-IDF), chỉ nội dung: macro-F1 0.7182
+08:32:25 === phần seed
+08:32:27 seed 1
+08:36:31   ngẫu nhiên, seed 1 | MNB (TF-IDF): macro-F1 0.6983
+08:37:18   ngẫu nhiên, seed 1 | Linear SVM (TF-IDF): macro-F1 0.7484
+08:41:23   ngẫu nhiên, seed 1 | Hồi quy logistic (TF-IDF): macro-F1 0.7360
+08:41:26 seed 2
+08:45:26   ngẫu nhiên, seed 2 | MNB (TF-IDF): macro-F1 0.6907
+08:46:15   ngẫu nhiên, seed 2 | Linear SVM (TF-IDF): macro-F1 0.7456
+08:49:52   ngẫu nhiên, seed 2 | Hồi quy logistic (TF-IDF): macro-F1 0.7326
+08:49:54 seed 3
+08:53:42   ngẫu nhiên, seed 3 | MNB (TF-IDF): macro-F1 0.6958
+08:54:25   ngẫu nhiên, seed 3 | Linear SVM (TF-IDF): macro-F1 0.7477
+08:58:10   ngẫu nhiên, seed 3 | Hồi quy logistic (TF-IDF): macro-F1 0.7332
+08:58:12 seed 4
+09:02:39   ngẫu nhiên, seed 4 | MNB (TF-IDF): macro-F1 0.6931
+09:03:32   ngẫu nhiên, seed 4 | Linear SVM (TF-IDF): macro-F1 0.7457
+09:06:06   ngẫu nhiên, seed 4 | Hồi quy logistic (TF-IDF): macro-F1 0.7332
+09:06:09 seed 5
+09:10:09   ngẫu nhiên, seed 5 | MNB (TF-IDF): macro-F1 0.6915
+09:10:53   ngẫu nhiên, seed 5 | Linear SVM (TF-IDF): macro-F1 0.7413
+09:15:20   ngẫu nhiên, seed 5 | Hồi quy logistic (TF-IDF): macro-F1 0.7307
+09:15:21 === phần chia
+09:19:27   theo thời gian (test 2012) | MNB (TF-IDF): macro-F1 0.6874
+09:20:14   theo thời gian (test 2012) | Linear SVM (TF-IDF): macro-F1 0.7457
+09:22:39   theo thời gian (test 2012) | Hồi quy logistic (TF-IDF): macro-F1 0.7296
+09:26:48   theo người dùng | MNB (TF-IDF): macro-F1 0.6942
+09:27:41   theo người dùng | Linear SVM (TF-IDF): macro-F1 0.7463
+09:29:30   theo người dùng | Hồi quy logistic (TF-IDF): macro-F1 0.7251
+09:29:30 === phần hinh
+  nhom_do_dai  so_tu_tu  so_tu_den  macro_f1 Linear SVM (TF-IDF)  macro_f1 Bi-LSTM
+ngắn nhất 25%         3         34                        0.7461            0.7384
+       25–50%        35         57                        0.7434            0.7406
+       50–75%        58         99                        0.7476            0.7495
+ dài nhất 25%       100       2131                        0.7354            0.7310
+Linear SVM (TF-IDF)  tieu_cuc  trung_lap  tich_cuc
+score                                             
+1                       0.904      0.031     0.065
+2                       0.680      0.207     0.112
+3                       0.256      0.472     0.272
+4                       0.043      0.123     0.834
+5                       0.014      0.008     0.978
+09:29:39 xong

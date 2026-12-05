@@ -1,0 +1,21 @@
+﻿10:08:22 hiệu chỉnh: {'macro_f1_svm_goc': 0.7446, 'macro_f1_sau_hieu_chinh': 0.7149, 'ty_le_doi_nhan': 0.0498}
+    khoang  so_danh_gia  xac_suat_tb  ty_le_dung
+(0.0, 0.5]         2045        0.452       0.430
+(0.5, 0.6]         3751        0.550       0.514
+(0.6, 0.7]         3998        0.652       0.611
+(0.7, 0.8]         5217        0.753       0.723
+(0.8, 0.9]         8902        0.856       0.868
+(0.9, 1.0]        54681        0.972       0.987
+10:08:24 tieu_cuc not, terrible, disappointed, disappointing, worst, not good, awful, 2 stars, horrible, yuck
+10:08:24 trung_lap 3 stars, ok, three stars, but, okay, however, average, so so, 3 star, not bad
+10:08:24 tich_cuc great, delicious, excellent, best, perfect, good, yummy, wonderful, awesome, love
+10:08:31 RF: not, but, great, best, delicious, ok, and, love, was, the best, good, the, disappointed, excellent, perfect
+10:08:38 [5 sao] Linear SVM -> tich_cuc 0.94: great +0.101; highly +0.066; recommended +0.045; without +0.045; good +0.042; sweet -0.038; fresh +0.038; too -0.029
+10:08:38 [5 sao] Bi-LSTM -> tich_cuc 1.00: highly +0.037; good +0.029; purees +0.029; without +0.028; great +0.022; recommended +0.022; and +0.020; fresh +0.019
+10:08:38 [1 sao] Linear SVM -> tieu_cuc 0.71: not +0.170; touch +0.107; changed +0.064; love -0.063; subscription +0.048; to +0.043; product +0.041; but -0.036
+10:08:38 [1 sao] Bi-LSTM -> tieu_cuc 0.80: not +0.467; touch +0.167; subscription +0.086; changed +0.074; love -0.053; cancel -0.052; newman -0.031; cats -0.028
+10:08:39 [3 sao] Linear SVM -> trung_lap 0.48: not +0.141; my +0.072; had +0.061; better +0.058; strong +0.050; and -0.040; star -0.039; enough +0.028
+10:08:39 [3 sao] Bi-LSTM -> tieu_cuc 0.44: not +0.321; worse +0.236; iced -0.164; have -0.151; i -0.126; deduction -0.097; coffe +0.079; star +0.057
+10:08:39 [5 sao] Linear SVM -> tieu_cuc 0.60: not +0.107; description +0.104; picture +0.079; is -0.041; they +0.032; but -0.031; as -0.028; it -0.019
+10:08:39 [5 sao] Bi-LSTM -> trung_lap 0.50: description +0.193; agree -0.100; picture -0.086; coffees +0.076; which +0.069; and -0.056; states -0.049; do -0.041
+10:10:11 độ ổn định LIME (Jaccard top 5, 2 seed, 30 câu): {'Bi-LSTM': 0.814, 'Linear SVM': 0.859}

@@ -1,0 +1,2 @@
+mo_hinh,nhom,macro_f1_val,accuracy_val,f1_tieu_cuc_val,f1_trung_lap_val,f1_tich_cuc_val,giay_hoc_lai,giay_du_doan_val,macro_f1_cv,do_lech_cv,tham_so_tot
+Random Forest (TF-IDF),tfidf,0.6444559538559403,0.8657403873069192,0.6986512175251199,0.3030888030888031,0.9316278409538981,1395.9837421998382,9.19986220006831,0.6147542420741473,0.008153460722523792,"{'max_features': 'sqrt', 'min_samples_leaf': 3} (tinh chỉnh trên mẫu 100k, học lại trên toàn train)"

@@ -1,0 +1,35 @@
+﻿03:28:50 train 275077 val 39297
+03:28:50 === phần tfidf
+03:28:50   Luôn đoán lớp đông nhất: val macro-F1 0.2920 
+03:28:50 MNB (TF-IDF): 8 tổ hợp x 5 lớp
+04:06:26   MNB (TF-IDF): val macro-F1 0.6917 {'alpha': 0.03, 'fit_prior': True}
+04:06:33 Linear SVM (TF-IDF): 3 tổ hợp x 5 lớp
+04:24:41   Linear SVM (TF-IDF): val macro-F1 0.7462 {'C': 0.1}
+04:24:48 Hồi quy logistic (TF-IDF): 2 tổ hợp x 5 lớp
+04:55:54   Hồi quy logistic (TF-IDF): val macro-F1 0.7319 {'C': 4.0}
+04:56:01 === phần rf
+04:56:03 Random Forest: tinh chỉnh trên mẫu 100000
+05:31:30   tham số tốt trên mẫu: {'max_features': 'sqrt', 'min_samples_leaf': 3}
+05:54:56   Random Forest (TF-IDF): val macro-F1 0.6445 
+05:55:28 === phần nhung
+05:56:57 Word2Vec: tạo vector 89 s (275077, 100)
+05:56:57 Linear SVM (Word2Vec): 3 tổ hợp x 5 lớp
+06:03:58   Linear SVM (Word2Vec): val macro-F1 0.6525 {'C': 0.1}
+06:03:58 Hồi quy logistic (Word2Vec): 3 tổ hợp x 5 lớp
+06:05:36   Hồi quy logistic (Word2Vec): val macro-F1 0.6205 {'C': 10.0}
+06:22:38   Random Forest (Word2Vec): val macro-F1 0.5351 
+06:24:47 FastText: tạo vector 98 s (275077, 100)
+06:24:48 Linear SVM (FastText): 3 tổ hợp x 5 lớp
+06:31:14   Linear SVM (FastText): val macro-F1 0.6536 {'C': 1.0}
+06:31:14 Hồi quy logistic (FastText): 3 tổ hợp x 5 lớp
+06:32:53   Hồi quy logistic (FastText): val macro-F1 0.6234 {'C': 10.0}
+06:50:01   Random Forest (FastText): val macro-F1 0.5353 
+06:50:31 === phần lech
+06:50:31 Xử lý lệch nhãn với Linear SVM, C = 0.1
+06:50:31 Linear SVM, không xử lý: 1 tổ hợp x 5 lớp
+07:10:26   Linear SVM, không xử lý: val macro-F1 0.6922 {}
+07:10:27 Linear SVM, trọng số lớp: 1 tổ hợp x 5 lớp
+07:15:52   Linear SVM, trọng số lớp: val macro-F1 0.7462 {}
+07:15:52 Linear SVM, nhân bản lớp ít: 1 tổ hợp x 5 lớp
+07:28:49   Linear SVM, nhân bản lớp ít: val macro-F1 0.7337 {}
+07:28:50 xong

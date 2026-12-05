@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+*.pyc
+.streamlit/secrets.toml
+# Dữ liệu gốc và file trung gian lớn: tải lại theo README
+data/
+*.parquet
+# Word2Vec, FastText nặng, tạo lại bằng src.features
+models/*.model*
+# Random Forest nặng khoảng 300 MB mỗi file (quá giới hạn 100 MB của GitHub), tạo lại bằng src.mo_hinh_co_dien
+models/*rf*.joblib
