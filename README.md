@@ -7,6 +7,8 @@ Phân loại mỗi đánh giá thành ba nhãn theo số sao: **tiêu cực** (1
 **tích cực** (4–5 sao); so sánh Naive Bayes đa thức, Linear SVM, Random Forest, hồi quy logistic
 và Bi-LSTM trên TF-IDF n-gram 1–3 và Word2Vec/FastText; dashboard Streamlit cảnh báo bình luận tiêu cực.
 
+**App trực tuyến:** https://datamining-btl.streamlit.app (bản trên mạng chỉ có Linear SVM; Bi-LSTM chạy khi cài PyTorch trên máy).
+
 ## Kết quả chính (tập test, 78.594 đánh giá)
 
 | Mô hình | Macro-F1 | F1 tiêu cực | F1 trung lập | F1 tích cực |
